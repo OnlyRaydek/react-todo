@@ -29,8 +29,8 @@ export const Contacts = () => {
               <input readOnly value={contact.email} />
               <input readOnly value={contact.phone} />
               <div className='buttons'>
-                <button className='edit'>Edit the contact</button>
-                <button className='delete'>Delete a contact</button>
+                <button className='edit'>Edit</button>
+                <button className='delete'>Delete</button>
               </div>
             </li>
           )}

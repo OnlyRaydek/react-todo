@@ -14,7 +14,6 @@
     border-radius: 50px;
     background: linear-gradient(134.35deg, #90F1E0 39.96%, rgba(216, 234, 255, 0.06) 77.5%);
     box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-    overflow: auto;
 
     & .title {
       margin-top: 93px;
@@ -32,33 +31,34 @@
 
     & .list {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
+      flex-direction: column;
       gap: 39px;
       margin: 115px auto 0;
       max-width: 871px;
+      height: 420px;
+      overflow: auto;
       
       @media screen and (max-width: 1024px) {
-        flex-direction: column;
         margin: 60px auto 0;
       }
 
       & li {
         display: flex;
+        align-items: center;
+        gap: 8px;
         
         & input {
           display: flex;
-          padding: 9px 17px;
+          padding: 2px 8px;
           width: 100%;
           max-width: 395px;
           font-family: 'Overpass Mono', sans-serif;
           font-weight: 400;
-          font-size: 24px;
+          font-size: 16px;
           line-height: 30px;
           color: #656161;
           border: 3px solid #7930EF;
-          border-radius: 20px;
+          border-radius: 12px;
           background-color: transparent;
           
           &:focus-visible {
@@ -71,10 +71,10 @@
     & .buttons {
       display: flex;
       justify-content: center;
-      margin: 135px auto 0;
       gap: 8px;
       width: 100%;
       max-width: 910px;
+      height: 32px;
       
       @media screen and (max-width: 1024px) {
         margin: 75px auto 0;
@@ -86,14 +86,14 @@
         justify-content: center;
         width: 100%;
         max-width: 256px;
-        height: 83px;
+        height: 100%;
         font-family: 'Overpass Mono', sans-serif;
         font-weight: 400;
-        font-size: 24px;
+        font-size: 16px;
         line-height: 30px;
         color: #FFFFFF;
         border: none;
-        border-radius: 20px;
+        border-radius: 8px;
         opacity: 0.7;
         filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
         cursor: pointer;
